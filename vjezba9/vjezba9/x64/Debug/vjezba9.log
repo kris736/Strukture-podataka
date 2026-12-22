@@ -1,0 +1,3 @@
+﻿  vjezba9.c
+C:\Users\Korisnik\Desktop\vjezbe\vjezba9\vjezba9\vjezba9.c(118,11): warning C4244: 'function': conversion from 'time_t' to 'unsigned int', possible loss of data
+  vjezba9.vcxproj -> C:\Users\Korisnik\Desktop\vjezbe\vjezba9\x64\Debug\vjezba9.exe
